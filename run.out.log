@@ -1,0 +1,57 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.siddharth:student >------------------------
+[INFO] Building student 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ student >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ student ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ student ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ student ---
+[INFO] skip non existing resourceDirectory G:\JFS\student\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ student ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ student <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ student ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-03-29T01:28:16.103+05:30  INFO 12272 --- [student] [           main] c.siddharth.student.StudentApplication   : Starting StudentApplication using Java 21.0.8 with PID 12272 (G:\JFS\student\target\classes started by sm447 in G:\JFS\student)
+2026-03-29T01:28:16.106+05:30  INFO 12272 --- [student] [           main] c.siddharth.student.StudentApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-03-29T01:28:16.633+05:30  INFO 12272 --- [student] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-29T01:28:16.714+05:30  INFO 12272 --- [student] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 1 JPA repository interface.
+2026-03-29T01:28:17.138+05:30  INFO 12272 --- [student] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-03-29T01:28:17.156+05:30  INFO 12272 --- [student] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-29T01:28:17.157+05:30  INFO 12272 --- [student] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-29T01:28:17.204+05:30  INFO 12272 --- [student] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-29T01:28:17.205+05:30  INFO 12272 --- [student] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1064 ms
+2026-03-29T01:28:17.311+05:30  INFO 12272 --- [student] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-29T01:28:17.352+05:30  INFO 12272 --- [student] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-29T01:28:17.377+05:30  INFO 12272 --- [student] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-29T01:28:17.552+05:30  INFO 12272 --- [student] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-29T01:28:17.574+05:30  INFO 12272 --- [student] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-29T01:28:17.837+05:30  INFO 12272 --- [student] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@62b0bf85
+2026-03-29T01:28:17.839+05:30  INFO 12272 --- [student] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-29T01:28:18.610+05:30  INFO 12272 --- [student] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-29T01:28:18.668+05:30  INFO 12272 --- [student] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-29T01:28:18.940+05:30  WARN 12272 --- [student] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-29T01:28:19.302+05:30  INFO 12272 --- [student] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2026-03-29T01:28:19.311+05:30  INFO 12272 --- [student] [           main] c.siddharth.student.StudentApplication   : Started StudentApplication in 3.513 seconds (process running for 3.819)
